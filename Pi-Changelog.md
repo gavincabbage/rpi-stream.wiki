@@ -18,13 +18,9 @@ Connected to the network with 'Use DHCP Hostname' enabled and set to `johnny5`.
 
 Also installed `nmap` with `apt-get`.
 
-##Configured users
+# Configured users
 
 Created a password for `root` user.
-
-Created new user named `johnny` and added to sudoers file using `visudo`.
-
-Left default `pi` user as backup.
 
 # OLD J5 STEPS
 
